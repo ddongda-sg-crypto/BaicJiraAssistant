@@ -1,0 +1,225 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f5f6f8;
+  color: #1f2937;
+}
+
+.container {
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 16px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 22px;
+}
+
+.source {
+  margin: 0 0 16px;
+  color: #4b5563;
+  font-size: 13px;
+  word-break: break-all;
+}
+
+.path-config {
+  margin-bottom: 12px;
+}
+
+.path-config label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+  color: #374151;
+}
+
+.path-row {
+  display: flex;
+  gap: 8px;
+}
+
+.path-row input {
+  flex: 1;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 8px 10px;
+  font-size: 14px;
+}
+
+.path-row button {
+  border: 0;
+  border-radius: 6px;
+  padding: 8px 12px;
+  cursor: pointer;
+  background: #e5e7eb;
+  font-size: 14px;
+}
+
+.preview {
+  margin: 6px 0 0;
+  color: #4b5563;
+  font-size: 12px;
+  word-break: break-all;
+}
+
+.toolbar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.toolbar button,
+.download {
+  border: 0;
+  border-radius: 6px;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.toolbar button {
+  background: #e5e7eb;
+}
+
+.list {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 8px;
+  min-height: 180px;
+  max-height: 360px;
+  overflow: auto;
+}
+
+.progress-section {
+  margin-top: 12px;
+}
+
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.progress-summary {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.progress-list {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 8px;
+  min-height: 90px;
+  max-height: 220px;
+  overflow: auto;
+}
+
+.progress-item {
+  padding: 8px;
+  border-radius: 6px;
+  background: #f9fafb;
+  margin-bottom: 8px;
+}
+
+.progress-item:last-child {
+  margin-bottom: 0;
+}
+
+.progress-name {
+  font-size: 13px;
+  margin-bottom: 6px;
+  word-break: break-all;
+}
+
+.progress-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #6b7280;
+  margin-bottom: 6px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  border-radius: 99px;
+  background: #e5e7eb;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #2563eb;
+  width: 0;
+}
+
+.retry-btn {
+  margin-top: 8px;
+  border: 0;
+  border-radius: 6px;
+  padding: 6px 10px;
+  cursor: pointer;
+  background: #ef4444;
+  color: #fff;
+  font-size: 12px;
+}
+
+.hint {
+  margin: 8px 0 0;
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 6px;
+  border-radius: 6px;
+}
+
+.item:hover {
+  background: #f9fafb;
+}
+
+.item label {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  line-height: 1.2;
+}
+
+.item .name {
+  font-size: 14px;
+}
+
+.item .url {
+  font-size: 12px;
+  color: #6b7280;
+  word-break: break-all;
+}
+
+.empty {
+  color: #6b7280;
+  padding: 12px;
+}
+
+.footer {
+  margin-top: 12px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.download {
+  background: #2563eb;
+  color: #fff;
+}

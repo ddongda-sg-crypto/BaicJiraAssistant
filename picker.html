@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BaicJiraAssistant</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>BaicJiraAssistant</h1>
+      <p id="sourceInfo" class="source"></p>
+
+      <section class="path-config">
+        <label for="baseFolderInput">下载子目录（相对系统下载目录）</label>
+        <div class="path-row">
+          <input
+            id="baseFolderInput"
+            type="text"
+            placeholder="留空=系统下载目录；例如：BaicJiraAssistant 或 teamA/jira"
+          />
+          <button id="savePathBtn" type="button">保存</button>
+        </div>
+        <p id="folderPreview" class="preview"></p>
+      </section>
+
+      <section class="toolbar">
+        <button id="selectAllBtn" type="button">全选</button>
+        <button id="unselectAllBtn" type="button">取消全选</button>
+      </section>
+
+      <section id="listContainer" class="list"></section>
+
+      <section class="progress-section">
+        <div class="progress-header">
+          <strong>下载进度</strong>
+          <span id="progressSummary" class="progress-summary">暂无下载任务</span>
+        </div>
+        <div id="progressContainer" class="progress-list">
+          <div class="empty">点击下载后在这里显示每个文件进度。</div>
+        </div>
+        <p class="hint">
+          已使用静默下载（不主动弹路径窗口）。若浏览器开启“下载前询问每个文件保存位置”，仍会弹框；可在浏览器下载设置中关闭。
+        </p>
+      </section>
+
+      <footer class="footer">
+        <button id="downloadBtn" type="button" class="download">下载选中</button>
+      </footer>
+    </main>
+
+    <script src="picker.js"></script>
+  </body>
+</html>

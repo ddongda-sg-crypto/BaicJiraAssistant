@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "BaicJiraAssistant",
+  "version": "1.0.0",
+  "description": "在 Jira/Redmine 页面通过右键选择并下载日志与视频文件。",
+  "permissions": [
+    "contextMenus",
+    "downloads",
+    "scripting",
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://*/browse/*",
+    "http://*/browse/*",
+    "http://redmine2.adayotsp.com:1889/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "action": {
+    "default_title": "BaicJiraAssistant",
+    "default_icon": "icon.png"
+  }
+}
